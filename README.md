@@ -17,6 +17,11 @@ npm run dev
 
 Then open `http://localhost:3000` and make one bad decision seven times.
 
+## Deploy to Vercel
+
+Import this repository and set the Vercel project’s **Root Directory** to
+`do-not-press`. Keep the detected Next.js, npm, build, and output settings.
+
 ## Checks
 
 ```bash

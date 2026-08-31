@@ -1,7 +1,10 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
-const siteOrigin = process.env.NEXT_PUBLIC_SITE_ORIGIN ?? 'http://localhost:3000';
+const vercelProductionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const siteOrigin =
+  process.env.NEXT_PUBLIC_SITE_ORIGIN ??
+  (vercelProductionHost ? `https://${vercelProductionHost}` : 'http://localhost:3000');
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteOrigin),
