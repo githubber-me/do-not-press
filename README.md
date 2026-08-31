@@ -1,16 +1,13 @@
 # DO NOT PRESS
 
 A seven-act interactive browser catastrophe disguised as one very pressable
-button.
-
-The experience lives in `do-not-press/` and is deliberately asset-light: its
-particle swarms, event horizon, interface collapse, procedural sound, and rewind
-sequence are generated in the browser.
+button. Every press escalates the incident through gravity failure, cursor
+multiplication, an emergency broadcast, a browser-sized singularity, and a
+temporal rewind.
 
 ## Run it
 
 ```bash
-cd do-not-press
 npm install
 npm run dev
 ```
@@ -19,8 +16,12 @@ Then open `http://localhost:3000` and make one bad decision seven times.
 
 ## Deploy to Vercel
 
-Import this repository and set the Vercel project’s **Root Directory** to
-`do-not-press`. Keep the detected Next.js, npm, build, and output settings.
+Import this repository and keep the automatically detected Next.js, npm, build,
+and output settings. The application is at the repository root, so no Root
+Directory override is required.
+
+Vercel automatically provides the production domain used for Open Graph image
+URLs. `NEXT_PUBLIC_SITE_ORIGIN` remains available as an optional override.
 
 ## Checks
 
